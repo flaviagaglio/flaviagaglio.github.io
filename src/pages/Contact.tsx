@@ -1,6 +1,6 @@
 import { Mail } from 'lucide-react';
 import { NAV_HEIGHT } from '../components/Nav';
-import { LinkedinIcon as Linkedin, GithubIcon as Github, InstagramIcon as Instagram } from '../components/icons/BrandIcons';
+import { LinkedinIcon as Linkedin, GithubIcon as Github } from '../components/icons/BrandIcons';
 
 const cards = [
   { icon: Mail, label: 'Email', value: 'flaviagaglio9@gmail.com', href: 'mailto:flaviagaglio9@gmail.com' },
@@ -11,7 +11,6 @@ const cards = [
     href: 'https://www.linkedin.com/in/flavia-gaglio-4a30b0335/',
   },
   { icon: Github, label: 'GitHub', value: 'flaviagaglio', href: 'https://github.com/flaviagaglio' },
-  { icon: Instagram, label: 'Instagram', value: '@flaviagaglio', href: 'https://www.instagram.com/flaviagaglio/' },
 ];
 
 export function Contact() {

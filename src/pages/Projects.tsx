@@ -20,7 +20,7 @@ export function Projects() {
           Selected and complete work.
         </h1>
         <p className="text-muted-foreground max-w-xl mt-5">
-          From the Master's thesis in progress to coursework built at 2am — every project here links to a real case
+          From the Master's thesis to coursework built at 2am — every project here links to a real case
           study. Where the code isn't public, that's noted plainly instead of a dead end: it's academic work, and
           publishing it isn't always appropriate. Depending on the specific project, I may be able to share it
           privately on request —{' '}

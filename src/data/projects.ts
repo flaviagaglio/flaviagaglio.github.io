@@ -92,15 +92,15 @@ export const projects: Project[] = [
     title: 'Biometric Anti-Spoofing via Perspiration & Facial rPPG',
     category: 'biometrics',
     summary:
-      "Master's thesis in progress: detecting presentation attacks in biometric authentication by analyzing perspiration patterns in fingerprint images and remote photoplethysmography (rPPG) signals extracted from facial video.",
+      "Master's thesis: detecting presentation attacks in biometric authentication by analyzing perspiration patterns in fingerprint images and remote photoplethysmography (rPPG) signals extracted from facial video.",
     stack: ['Python', 'Anti-Spoofing', 'rPPG', 'Signal Processing', 'Biometrics'],
     status: 'academic-private',
-    stage: 'Ongoing',
+    stage: 'Completed',
     featured: false,
     metrics: [
       { label: 'Stage', value: "Master's thesis" },
       { label: 'Modalities', value: 'Fingerprint + face' },
-      { label: 'Status', value: 'In progress' },
+      { label: 'Status', value: 'Completed' },
     ],
     body: {
       problem:
@@ -110,9 +110,9 @@ export const projects: Project[] = [
       architecture:
         'A dual pipeline: one branch processes sequential fingerprint captures to isolate perspiration-related texture changes, the other extracts an rPPG signal from facial video regions and analyzes it for the periodicity and noise characteristics of a live pulse.',
       results:
-        "Work is ongoing as part of the Master's program; quantitative results are not yet finalized and will be documented once the thesis is complete.",
+        'The system achieved 10.52% EER on the face module and 2.20% EER on the fingerprint module. Feature-level fusion reached 0.94% ± 0.58% EER across 200 Monte Carlo permutations, compared with 1.66% ± 0.97% EER for score-level fusion.',
       limits:
-        'As an active thesis, evaluation is still being carried out on constrained academic datasets rather than production-scale, diverse data — a common and expected limitation at this stage of the research.',
+        'The evaluation used a chimeric dataset: face and fingerprint samples came from different subjects, and real-world deployment remains limited by video compression, rPPG quality and cross-sensor fingerprint degradation.',
     },
     links: {},
   },
@@ -140,7 +140,7 @@ export const projects: Project[] = [
       results:
         'The system reliably verified enrolled identities on the evaluation set used for the coursework, consistent with expected performance from a pretrained-embedding approach on a constrained academic dataset.',
       limits:
-        'Evaluated on a controlled academic dataset, not on adversarial or spoofed inputs — it assumes a genuine live face, and does not include liveness/anti-spoofing checks (that problem is the separate focus of the ongoing Master’s thesis above).',
+        'Evaluated on a controlled academic dataset, not on adversarial or spoofed inputs — it assumes a genuine live face and does not include liveness or anti-spoofing checks.',
     },
     links: {},
   },

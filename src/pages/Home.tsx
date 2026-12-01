@@ -23,8 +23,8 @@ const education = [
   },
   {
     title: 'First-Level University Master, Logical-Mathematical Disciplines',
-    meta: 'Ongoing',
-    body: 'Postgraduate specialization in logical and mathematical methods, pursued alongside the Master’s in AI & Cybersecurity.',
+    meta: 'Completed',
+    body: 'Postgraduate specialization in logical and mathematical methods, completed alongside the Master’s in AI & Cybersecurity.',
   },
   {
     title: 'Master’s Degree, Computer Engineering (Artificial Intelligence & Cybersecurity)',
@@ -67,8 +67,8 @@ export function Home() {
               </span>
             </h1>
             <p className="text-white/80 text-base sm:text-lg max-w-2xl mx-auto mt-8 leading-relaxed animate-fade-rise-delay">
-              Computer Engineering graduate with a growing focus on machine learning and biometric systems — and on
-              the ways these systems can be broken. Currently pursuing a Master's in AI &amp; Cybersecurity.
+              Computer Engineering graduate with a Master's in AI &amp; Cybersecurity, focusing on machine learning,
+              biometric systems — and on the ways these systems can be broken.
             </p>
             <div className="flex flex-wrap gap-4 justify-center mt-12 animate-fade-rise-delay-2">
               <Button variant="glass" size="lg" asChild>
@@ -94,13 +94,13 @@ export function Home() {
               I like building things that work and understanding exactly why they might not.
             </p>
             <p>
-              I hold a Bachelor's degree in Computer Engineering and I'm currently pursuing a Master's in Artificial
-              Intelligence and Cybersecurity. My academic path has given me a strong foundation in problem-solving,
+              I hold a Bachelor's degree in Computer Engineering and a Master's in Artificial Intelligence and
+              Cybersecurity. My academic path has given me a strong foundation in problem-solving,
               system design and security, with a particular focus on machine learning and biometric systems — both
               building them and studying how they can be attacked.
             </p>
             <p>
-              My current research looks at anti-spoofing in biometric authentication and I keep an ongoing interest
+              My research looks at anti-spoofing in biometric authentication and I maintain a strong interest
               in applied security topics like anomaly detection and modern authentication standards.
             </p>
             <p>
@@ -112,7 +112,7 @@ export function Home() {
           <div className="flex flex-col gap-4">
             {[
               { label: 'Education', value: 'B.Eng, Computer Engineering' },
-              { label: 'Currently', value: 'M.Sc, AI & Cybersecurity' },
+              { label: 'Education', value: 'M.Sc, AI & Cybersecurity' },
               { label: 'Focus areas', value: 'ML, biometrics, security' },
             ].map((f) => (
               <div key={f.label} className="liquid-glass rounded-2xl p-5">
