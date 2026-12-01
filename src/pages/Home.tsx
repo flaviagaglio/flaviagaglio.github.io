@@ -111,13 +111,12 @@ export function Home() {
           </div>
           <div className="flex flex-col gap-4">
             {[
-              { label: 'Education', value: 'B.Eng, Computer Engineering' },
-              { label: 'Education', value: 'M.Sc, AI & Cybersecurity' },
+              { label: 'Education', value: 'B.Eng, Computer Engineering\nM.Sc, AI & Cybersecurity' },
               { label: 'Focus areas', value: 'ML, biometrics, security' },
             ].map((f) => (
               <div key={f.label} className="liquid-glass rounded-2xl p-5">
                 <span className="block font-mono text-[0.65rem] uppercase tracking-wide text-muted-foreground mb-1">{f.label}</span>
-                <span className="block text-foreground">{f.value}</span>
+                <span className="block text-foreground whitespace-pre-line">{f.value}</span>
               </div>
             ))}
           </div>
